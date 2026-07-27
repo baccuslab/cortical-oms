@@ -1,0 +1,13 @@
+metric,cell_type,r,shuffle_p
+diff_drift,E,+0.122,0.7004
+diff_drift,I,+0.055,0.8590
+diff_drift,E+I,+0.198,0.5560
+global_drift,E,+0.035,0.8850
+global_drift,I,+0.090,0.7004
+global_drift,E+I,+0.115,0.6812
+diff_jitter,E,+0.105,0.8102
+diff_jitter,I,+0.453,0.0548
+diff_jitter,E+I,+0.432,0.0946
+global_jitter,E,+0.063,0.8762
+global_jitter,I,+0.439,0.0528
+global_jitter,E+I,+0.394,0.1554
